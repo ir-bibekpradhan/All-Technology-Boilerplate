@@ -86,8 +86,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -114,8 +114,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -213,8 +213,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -236,8 +236,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -266,8 +266,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -289,8 +289,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl git unzip
@@ -315,8 +315,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.stage.invisirisk.com"
-          app_token: WXPykgUhCOfgSlS70mWZKqDT2OcsJVloFgfp65iOqZw_z6qEn1Xe5G--woMJQkjxquseklSGJnN9cdaNxM0BeA
+          api_url: "https://app.dev.invisirisk.com"
+          app_token: 0luIX3q3x9bc6ah2-YeFahIdOA02Sg3owlXmJPftC2VHD-mqxuWp6ilv0FLe5XXa9GQjT55xCikKDX-v30qaDg
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
