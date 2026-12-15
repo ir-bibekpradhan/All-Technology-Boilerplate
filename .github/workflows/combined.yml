@@ -86,8 +86,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -114,8 +114,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -213,8 +213,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -236,8 +236,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -266,8 +266,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
@@ -289,8 +289,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl git unzip
@@ -315,8 +315,8 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@latest
         with:
-          api_url: "https://app.dev.invisirisk.com"
-          app_token: 2O9rCGt9jgqWKYGXyuCgGH5V5BMVuI9PWik56ipbRGhxGWeO4iVkaEn20IrmHFmzXJ6BHcYpjNK-WzA2gGaOow
+          api_url: "https://app.invisirisk.com"
+          app_token: Li8JFN-vp75qywqrp_8GNrr5Cq8cVXWUZlz9pXpSOus0MjRiCbIku91pFBk8l2T0WPfcLYbXMK-nxYPwG2SByQ
       # ============= InvisiRisk Setup End =============
       - uses: actions/checkout@v4
       - run: apt-get update && apt-get install -y curl
